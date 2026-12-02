@@ -26,5 +26,3 @@ the next time you open the program.
 - Checking user input with regular expressions
 - Using Git and GitHub to publish a project
 
-## Notes
-Built while learning Python, with AI assistance for guidance.
